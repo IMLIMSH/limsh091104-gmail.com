@@ -43,10 +43,13 @@ a direct replication.
 
 ## Data source
 
-`data/raw/cardio_base.csv` is the Kaggle **Cardiovascular Disease dataset**
-(sulianova), 70,000 patient records collected at the moment of medical
-examination plus patient-reported lifestyle fields:
+`data/raw/cardio_base.csv` was **provided by Hack4Health** as part of the
+Byte 2 Beat competition resource drive — 70,000 patient records collected
+at the moment of medical examination plus patient-reported lifestyle
+fields. Its structure (columns, row count) matches the public Kaggle
+**Cardiovascular Disease dataset** (sulianova):
 <https://www.kaggle.com/datasets/sulianova/cardiovascular-disease-dataset>
+— noted here for provenance, not as the team's original source.
 
 ## Repository structure
 
