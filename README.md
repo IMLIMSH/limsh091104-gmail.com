@@ -41,6 +41,13 @@ supports generalization of the *reclassification framework*, not a second measur
 of the *lifestyle self-report* finding specifically — the two shouldn't be presented as
 a direct replication.
 
+## Data source
+
+`data/raw/cardio_base.csv` is the Kaggle **Cardiovascular Disease dataset**
+(sulianova), 70,000 patient records collected at the moment of medical
+examination plus patient-reported lifestyle fields:
+<https://www.kaggle.com/datasets/sulianova/cardiovascular-disease-dataset>
+
 ## Repository structure
 
 ```
